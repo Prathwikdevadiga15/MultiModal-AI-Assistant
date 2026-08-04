@@ -1,42 +1,33 @@
-<<<<<<< HEAD
-Project Description
+# 🖼 MultiModal AI Assistant
 
-Features
+An intelligent **MultiModal AI Assistant** built using **Python, Streamlit, Hugging Face Transformers, and BLIP**. The assistant understands both **text and image inputs**, performs contextual reasoning, maintains conversational memory, validates responses, and generates evidence-based answers.
 
-Installation
-
-Run
-
-Models Used
-
-Folder Structure
-
-Screenshots
-=======
-# 🖼 Multi-Modal AI Assistant
-
-An intelligent Multi-Modal AI Assistant built using Python, Streamlit, Hugging Face Transformers, and BLIP. The assistant can understand both text and image inputs, perform contextual reasoning, maintain conversational memory, and generate evidence-based responses.
+---
 
 ## 🚀 Features
 
 - 📷 Image Understanding
 - 📝 Image Caption Generation using BLIP
-- 💬 Text Question Answering
+- 💬 Text-based Question Answering
 - 🧠 Contextual Reasoning
 - 🔄 Conversational Memory
 - ✅ Evidence-Based Response Generation
-- ⚠️ Ambiguity Handling
+- ⚠️ Ambiguity Detection & Handling
 - ✔️ Response Validation
-- 🎨 Streamlit Web Interface
+- 🎨 Interactive Streamlit Interface
+
+---
 
 ## 🛠 Technologies Used
 
 - Python
 - Streamlit
 - Hugging Face Transformers
-- BLIP Image Captioning Model
-- Pillow (PIL)
+- BLIP (Bootstrapping Language Image Pre-training)
 - PyTorch
+- Pillow (PIL)
+
+---
 
 ## 📂 Project Structure
 
@@ -46,8 +37,8 @@ MultiModal-AI-Assistant/
 ├── app.py
 ├── image_analyzer.py
 ├── reasoning.py
-├── validator.py
 ├── memory.py
+├── validator.py
 ├── requirements.txt
 ├── README.md
 ├── sample_images/
@@ -55,71 +46,87 @@ MultiModal-AI-Assistant/
 └── models/
 ```
 
+---
+
 ## ⚙️ Installation
 
-Clone the repository:
+Clone the repository
 
 ```bash
 git clone https://github.com/Prathwikdevadiga15/MultiModal-AI-Assistant.git
 ```
 
-Move into the project directory:
+Move into the project directory
 
 ```bash
 cd MultiModal-AI-Assistant
 ```
 
-Install the required packages:
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+---
+
+## ▶️ Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-Or:
+or
 
 ```bash
 python -m streamlit run app.py
 ```
 
-## 📷 How It Works
+---
+
+## 📖 How It Works
 
 1. Upload an image.
 2. The BLIP model generates an image caption.
 3. Enter a question related to the uploaded image.
-4. The assistant performs contextual reasoning.
-5. The system validates the response.
-6. The conversation history is maintained for future interactions.
+4. The assistant combines the visual information and user query.
+5. Contextual reasoning is applied to generate an appropriate response.
+6. The response is validated before being displayed.
+7. Conversation history is stored for future interactions.
 
-## 📌 Example
+---
 
-### User Question
+## 🎯 Assignment Objectives Achieved
 
-```
-What is happening in this image?
-```
+- ✅ Understand text and image inputs
+- ✅ Analyze visual content
+- ✅ Extract meaningful information
+- ✅ Maintain conversational context
+- ✅ Perform contextual reasoning
+- ✅ Handle ambiguous queries
+- ✅ Generate evidence-based responses
+- ✅ Validate responses
+- ✅ Interactive Streamlit application
 
-### Assistant Response
+---
 
-```
-The image shows a dog sitting on a desk with a laptop. This conclusion is based on the visual information extracted from the uploaded image.
-```
+## 📸 Sample Usage
 
-## 🎯 Expected Outcomes
+**User:** What is happening in this image?
 
-- Understand both text and image inputs.
-- Analyze visual content.
-- Extract meaningful information from images.
-- Maintain conversational context.
-- Perform intelligent reasoning.
-- Generate evidence-based responses.
-- Handle ambiguous questions appropriately.
-- Validate generated responses.
+**Assistant:** The uploaded image shows a dog sitting beside a laptop on a desk. Based on the visual content, it appears the dog is indoors near a workspace.
+
+---
+
+## 🔮 Future Improvements
+
+- OCR for document understanding
+- Voice input support
+- Multiple image comparison
+- Retrieval-Augmented Generation (RAG)
+- Support for larger Vision-Language Models
+
+---
 
 ## 👨‍💻 Author
 
@@ -129,5 +136,4 @@ GitHub: https://github.com/Prathwikdevadiga15
 
 ---
 
-⭐ If you found this project useful, consider giving it a star!
->>>>>>> 795e1acdd43da8d41e6ad2e07277b7af382436b3
+⭐ If you found this project useful, please consider giving it a star.
